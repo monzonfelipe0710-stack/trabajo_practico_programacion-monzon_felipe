@@ -18,7 +18,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/monzonfelipe0710-stack/trabajo_practico_programacion-monzon_felipe/issues"
   },
